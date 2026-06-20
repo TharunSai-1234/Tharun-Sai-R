@@ -22,3 +22,23 @@ Cybersecurity professional focused on security operations, threat detection, inc
 
 ### Open To
 SOC Analyst, Threat Hunter, Detection Engineer, and Incident Response opportunities.
+
+## Currently Learning
+
+* Advanced Threat Hunting
+* Detection Engineering
+* Splunk Use Case Development
+* AWS Security Monitoring
+* Incident Response Workflows
+
+## Certifications
+
+* CompTIA Security+
+* CompTIA Network+
+* CEH
+* PCEP
+
+## Connect With Me
+
+LinkedIn: https://www.linkedin.com/in/tharun-s-r-028b17b4/
+
